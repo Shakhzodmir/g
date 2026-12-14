@@ -1,40 +1,47 @@
 # Gapimiz
 
-Приложение для общения и развития речи для детей и взрослых с аутизмом и другими нарушениями речи. Сделано в первую очередь для Узбекистана и стран СНГ.
-Nutqida qiyinchiligi bor bolalar va kattalar uchun muloqot va oʻyin ilovasi.
+A communication and speech app for children and adults with autism and other speech difficulties, made first of all for Uzbekistan and the CIS countries.
 
-**Открыть:** https://shakhzodmir.github.io/g/ (ставится на телефон, ПК и интерактивную доску как приложение; после первого открытия работает без интернета)
+*Nutqida qiyinchiligi bor bolalar va kattalar uchun muloqot va oʻyin ilovasi.*
 
-## Что внутри
-- **Говорить (AAC):** карточки с озвучкой на узбекском (латиница и кириллица) и русском. Ядро 6×6 на фиксированных местах, темы, своя запись голоса, свои фото, режим «показываю», клавиатура и шкала боли для взрослых.
-- **Мой день, таймер, звёздочки:** визуальные опоры для предсказуемости.
-- **Уголок спокойствия и «Перерыв»:** кнопка всегда на месте, дыхание без звука по умолчанию.
-- **Мои чувства и социальные истории.**
-- **Игры и разминка:** без проигрыша, без таймеров; микрофон и камера необязательны, всё остаётся на устройстве.
-- **Режим доски:** крупно и в зоне досягаемости детей; панель педагога.
-- **Раздел для взрослых:** прогресс без оценок, редактор карточек, профили, настройки, копия данных, печать карточек.
+**[Open the app](https://shakhzodmir.github.io/g/)**. It installs on a phone, a computer or an interactive whiteboard, and works offline after the first visit.
 
-## Принципы
-Спокойно по умолчанию, ничего не мигает и не звучит неожиданно, нет рейтингов и серий дней, ошибки не наказываются. Данные хранятся только на устройстве.
+<p align="center">
+  <img src="docs/screens/home.jpg" width="30%" alt="Home screen with the main sections" />
+  <img src="docs/screens/my-day.jpg" width="30%" alt="My day: a visual schedule" />
+  <img src="docs/screens/games.jpg" width="30%" alt="Games grouped by skill" />
+</p>
 
-## Разработка
+## What is inside
+
+- **Talk (AAC):** cards with voice in Uzbek (Latin and Cyrillic) and Russian. A 6 x 6 core board with fixed places, topics, your own voice recordings and photos, a "show" mode, plus a keyboard and a pain scale for adults.
+- **My day, timer and stars:** visual supports that make the day predictable.
+- **Calm corner and "Break":** the button is always in the same place; breathing is silent by default.
+- **My feelings and social stories.**
+- **Games and warm-up:** no losing and no timers. The microphone and camera are optional and everything stays on the device.
+- **Whiteboard mode:** large and within children's reach, with a panel for the teacher.
+- **Adults' area:** progress without grades, a card editor, profiles, settings, a data backup and printable cards.
+
+## Principles
+
+Calm by default: nothing flashes or makes an unexpected sound. There are no ratings and no day streaks, and mistakes are never punished. Data is stored only on the device.
+
+## Built with
+
+Vite, React 19, TypeScript, PWA (Workbox), Dexie and Motion.
+
 ```bash
 npm install
 npm run dev          # http://localhost:5173
 npm run typecheck && npm test
 npm run build        # dist/
-npx playwright test  # e2e (нужен предварительный npm run build)
-node e2e/audit.mjs http://localhost:5173/   # аудит текстов и отступов
+npx playwright test  # end-to-end tests (run npm run build first)
 ```
-Стек: Vite, React 19, TypeScript, PWA (Workbox), Dexie, Motion. Подробности: `docs/`.
 
-- `docs/superpowers/specs/` — спецификация продукта
-- `docs/superpowers/plans/` — план реализации
-- `docs/research/research-report.md` — исследование (конкуренты, доказательная база, технологии, Узбекистан, бизнес)
-- `docs/content-review-v0.1.md` — что должен проверить носитель языка и логопед до пилота
-- `scripts/README.md` — как пересоздать озвучку и символы
+More in `docs/` (mostly in Russian): the product specification and plan in `docs/superpowers/`, the research report in `docs/research/research-report.md`, the list a native speaker and a speech therapist should check before a pilot in `docs/content-review-v0.1.md`, and `scripts/README.md` on how to regenerate the voice clips and symbols.
 
-## Лицензии
-Символы: Microsoft Fluent Emoji (MIT). Озвучка: готовые клипы Microsoft Azure Neural TTS (uz-UZ-MadinaNeural, ru-RU-SvetlanaNeural), синтетический голос; к пилоту можно заменить записью диктора. Шрифты Nunito и Onest: SIL OFL 1.1. Подробнее в разделе «О приложении».
+## Licences
 
-Gapimiz не является медицинским изделием и не заменяет занятия со специалистом.
+Symbols: Microsoft Fluent Emoji (MIT). Voice: clips made with Microsoft Azure Neural TTS (a synthetic voice that can be replaced by a recorded speaker before a pilot). Fonts Nunito and Onest: SIL OFL 1.1. Details are in the "About" section of the app.
+
+Gapimiz is not a medical device and does not replace sessions with a specialist.
